@@ -145,6 +145,11 @@ body {
 	position-area: right;
 }
 
+/* https://forum.obsidian.md/t/callout-block-slider-scrollbars-appear-over-last-line-mathjax-inline/123216 */
+.callout-content {
+	overflow-y: clip !important;
+}
+
 /**
  * Faded Comments
  */
