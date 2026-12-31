@@ -21,6 +21,7 @@ body {
 	--callout-border-width: calc(0.5 * var(--border-width));
 	--callout-border-radius: var(--radius-s);
   --callout-border-opacity: 1;
+	--callout-content-indent: 0.5em;
 }
 
 p:not(:has(img)) + ul {
