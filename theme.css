@@ -210,3 +210,10 @@ div.markdown-rendered > h2:first-child {
 .MathJax {
   color: var(--text-accent);
 }
+
+/**
+ * Line Numbers
+ */
+.relative-line-numbers-mono, .cm-lineNumbers .cm-gutterElement {
+	font-family: var(--font-monospace) !important;
+}
