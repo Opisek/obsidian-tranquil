@@ -24,8 +24,12 @@ body {
 	--callout-content-indent: 0.5em;
 }
 
-p:not(:has(img)) + ul {
+div.markdown-reading-view p:not(:has(img)) + ul {
 	margin-top: calc(-1 * var(--p-spacing));
+}
+
+div.markdown-reading-view li:not(:last-child) > p:last-child:has(img) {
+	margin-bottom: 1em;
 }
 
 /**
